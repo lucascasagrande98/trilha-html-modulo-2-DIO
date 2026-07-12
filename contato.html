@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template - Utilizar como modelo</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="horario.html">Horário</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <!-- Aqui vai o seu header -->
+                <img class="img-header" src="contato.svg" alt="Icone de calendário" />
+            </div>
+    
+            <div class="content">
+                <!-- Aqui vai o seu conteúdo -->
+                <h2>Meios de contato</h2>
+                <ul>
+                    <li>Telefone: (xx)xxxxx-xxxx</li>
+                    <li>Whatsapp: (xx)xxxxx-xxxx</li>
+                </ul>
+
+                <p>Av. dos Andradas n° 9 — Centro, Juiz de Fora/MG</p>
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6156.739493069179!2d-43.35383582305124!3d-21.7561067800816!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x989d4dab39403f%3A0xa1c196481ee9362f!2sTotal%20Mais%20Sa%C3%BAde!5e1!3m2!1spt-BR!2sus!4v1783870320710!5m2!1spt-BR!2sus" width="560" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                <form action="" method="post">
+                    <fieldset>
+                        <legend>Entre em contato:</legend>
+                        <label for="nome">
+                            Nome:<br />
+                            <input type="text" id="nome" name="nome" placeholder="Nome completo" />
+                        </label>
+                        <br />
+
+                        <label for="email">
+                            Email:<br />
+                            <input type="email" id="email" name="email" placeholder="Ex:email@email.com" />
+                        </label>
+                        <br />
+
+                        <label for="assunto">
+                            Assunto:<br />
+                            <input type="text" name="assunto" id="assunto" placeholder="Título da mensagem">
+                        </label>
+                        <br />
+
+                        <label for="mensagem">
+                            Mensagem:<br />
+                            <textarea name="mensagem" id="mensagem" placeholder="Escreva aqui o corpo da mensagem"></textarea>
+                        </label>
+                        <br />
+
+                        <input type="submit" value="Enviar">
+                        <input type="reset" value="Resetar">
+                    </fieldset>
+                </form>
+            </div>
+    
+            <div class="footer">
+                <!-- Aqui vai o seu rodapé -->
+                <p>&copy; 2026 Clínica Cuidando de você. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
